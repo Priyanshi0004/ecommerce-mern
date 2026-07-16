@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450" role="img" aria-label="Nomad Portable Speaker">
+  <defs>
+    <linearGradient id="gnomadportablespeaker" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e3a8a"/>
+      <stop offset="1" stop-color="#4f46e5"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#gnomadportablespeaker)"/>
+  <circle cx="480" cy="90" r="150" fill="#a5b4fc" opacity="0.13"/>
+  <circle cx="530" cy="380" r="90" fill="#a5b4fc" opacity="0.10"/>
+  <rect x="60" y="60" width="46" height="4" rx="2" fill="#a5b4fc" opacity="0.9"/>
+  <text x="60" y="96" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="600"
+        letter-spacing="2.5" fill="#a5b4fc" opacity="0.95">AUDIO</text>
+  <text font-family="Segoe UI, system-ui, sans-serif" font-size="32" font-weight="700" fill="#ffffff"><tspan x="60" y="231">Nomad Portable</tspan><tspan x="60" y="269">Speaker</tspan></text>
+</svg>

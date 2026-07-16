@@ -1,0 +1,104 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  height: var(--header-h);
+  background: rgb(255 255 255 / 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--c-border);
+}
+
+.navbar__inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-5);
+}
+
+.navbar__brand {
+  font-size: var(--fs-xl);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--c-primary);
+}
+
+.navbar__links {
+  display: flex;
+  gap: var(--sp-4);
+  flex: 1;
+}
+
+.navbar__link {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--c-text-muted);
+  padding: var(--sp-1) 0;
+  border-bottom: 2px solid transparent;
+}
+
+.navbar__link:hover {
+  color: var(--c-text);
+}
+
+.navbar__link.active {
+  color: var(--c-text);
+  border-bottom-color: var(--c-primary);
+}
+
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+}
+
+.navbar__cart {
+  position: relative;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  padding: var(--sp-2) var(--sp-1);
+  /* The badge is absolutely positioned outside this box, so reserve room for it
+     or it overlaps whatever sits to the right. */
+  margin-right: var(--sp-3);
+}
+
+.navbar__badge {
+  position: absolute;
+  top: -2px;
+  right: -14px;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: var(--c-primary);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+
+.navbar__user {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--c-text-muted);
+  max-width: 140px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.navbar__user--loading {
+  width: 70px;
+  height: 14px;
+  border-radius: 999px;
+  background: var(--c-border);
+}
+
+@media (max-width: 640px) {
+  .navbar__links {
+    gap: var(--sp-3);
+  }
+  .navbar__user {
+    display: none;
+  }
+}

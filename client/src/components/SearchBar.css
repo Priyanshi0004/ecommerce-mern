@@ -1,0 +1,14 @@
+.search-bar {
+  flex: 1;
+  min-width: 200px;
+}
+
+.search-bar__input {
+  max-width: 340px;
+}
+
+@media (max-width: 640px) {
+  .search-bar__input {
+    max-width: none;
+  }
+}

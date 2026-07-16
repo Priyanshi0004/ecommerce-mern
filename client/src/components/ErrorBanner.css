@@ -1,0 +1,22 @@
+.error-banner {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--sp-4);
+  background: var(--c-danger-soft);
+  border: 1px solid #fecaca;
+  color: #991b1b;
+  border-radius: var(--radius-sm);
+  padding: var(--sp-3) var(--sp-4);
+  margin-bottom: var(--sp-4);
+  font-size: var(--fs-sm);
+}
+
+.error-banner__details {
+  margin: var(--sp-2) 0 0;
+  padding-left: var(--sp-4);
+}
+
+.error-banner__details li {
+  margin-top: var(--sp-1);
+}
